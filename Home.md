@@ -1,49 +1,19 @@
-# 🎧 Возможности Volume Controller Pro
+<html>
+<body>
+<!--StartFragment--><h1><span>Volume Controller Pro — полная документация Wiki</span></h1><p><strong><span>Версия документации:</span></strong><span> 5.2.96</span><br><strong><span>Основной браузер:</span></strong><span> Microsoft Edge</span><br><strong><span>Архитектура:</span></strong><span> Chromium / Manifest V3</span><br><strong><span>Языки интерфейса:</span></strong><span> Русский, English, Українська</span></p><div><hr></div><h1><span>Страница 1 — Home</span></h1><h1><span>🎧 Volume Controller Pro Wiki</span></h1><p><span>Добро пожаловать в официальную документацию </span><strong><span>Volume Controller Pro</span></strong><span> — расширения для управления громкостью, усиления сигнала и обработки звука непосредственно в браузере.</span></p><p><span>Volume Controller Pro объединяет инструменты регулировки громкости, эквализации, цифровой обработки аудио, автоматических звуковых профилей, визуализации и управления медиаплеерами.</span></p><h2><span>Основные возможности</span></h2>
+Раздел | Возможности
+-- | --
+🔊 Громкость | Управление громкостью вкладки до 600%
+🎚️ Усиление | Цифровое усиление и отдельное усиление обработанного сигнала
+🎛️ Эквалайзер | Графический EQ и параметрический PEQ
+🎵 Эффекты | Bass Boost, Voice Boost, компрессор, Limiter и другие DSP-инструменты
+🧠 Автоматизация | Жанровые профили и Smart Audio Scenes
+🎧 A/B | Сравнение оригинального и обработанного аудио
+📊 Диагностика | RMS, Peak, LUFS, True Peak и состояние аудиотракта
+🌈 Визуализация | Спектр, осциллограф и аудиовизуализаторы
+🎮 Медиаплеер | Управление поддерживаемыми веб-плеерами
+⚙️ Настройки | Поиск, профили, резервные копии и оформление
 
-Volume Controller Pro — расширение для Microsoft Edge, предназначенное для управления громкостью, улучшения качества звука и настройки аудиоэффектов.
-
-## 🔊 Управление громкостью
-
-- Регулировка громкости звука на поддерживаемых сайтах.
-- Цифровое усиление аудиосигнала.
-- Настройка уровня звука независимо от стандартного регулятора браузера.
-- Контроль уровня воспроизведения.
-
-## 🎚️ Обработка звука
-
-- Эквалайзер для настройки частот.
-- Усиление низких частот (Bass Boost).
-- Улучшение разборчивости голоса (Voice Boost).
-- Дополнительные аудиоэффекты.
-- Настройка параметров обработки.
-
-## 🎛️ Настройки и профили
-
-- Индивидуальная настройка звучания.
-- Сохранение пользовательских параметров.
-- Быстрые настройки аудиоэффектов.
-- Расширенные инструменты управления звуком.
-
-## 🎵 Медиаплеер
-
-- Управление воспроизведением на поддерживаемых сайтах.
-- Отображение текущего уровня громкости.
-- Быстрый доступ к аудионастройкам.
-
-## 📊 Мониторинг и диагностика
-
-- Отображение состояния захвата аудио.
-- Информация об активности обработки звука.
-- Визуализация аудиосигнала.
-- Помощь в поиске проблем с воспроизведением.
-
-## 🖥️ Совместимость
-
-- Браузер Microsoft Edge.
-- Поддерживаемые сайты с воспроизведением аудио и видео.
-
-Набор доступных функций может зависеть от версии расширения и используемого сайта.
-
----
-
-**Volume Controller Pro** — больше контроля над звуком прямо в браузере. 🎧
+<h2><span>Поддерживаемые веб-плееры</span></h2><ul><li><p><span>YouTube;</span></p></li><li><p><span>YouTube Music;</span></p></li><li><p><span>Spotify Web Player;</span></p></li><li><p><span>SoundCloud;</span></p></li><li><p><span>TikTok;</span></p></li><li><p><span>Twitch;</span></p></li><li><p><span>Kick.</span></p></li></ul><p><span>Поддержка конкретных команд зависит от сайта, его текущего интерфейса и доступных API.</span></p><h2><span>Ограничения</span></h2><p><span>Работа расширения может зависеть от:</span></p><ul><li><p><span>изменений веб-сайтов;</span></p></li><li><p><span>ограничений браузера;</span></p></li><li><p><span>разрешений расширения;</span></p></li><li><p><span>доступности AudioWorklet;</span></p></li><li><p><span>состояния AudioContext;</span></p></li><li><p><span>особенностей аудиоустройства;</span></p></li><li><p><span>доступности медиаплеера на конкретной странице.</span></p></li></ul><h2><span>Тестирование</span></h2><p><span>Автоматические проверки не заменяют полноценную ручную проверку в Microsoft Edge.</span></p><p><span>Отдельно должны проверяться:</span></p><ul><li><p><span>захват аудио;</span></p></li><li><p><span>работа SPA-страниц;</span></p></li><li><p><span>реальное прослушивание;</span></p></li><li><p><span>измерения True Peak и LRA;</span></p></li><li><p><span>поведение VAD на реальных данных;</span></p></li><li><p><span>производительность;</span></p></li><li><p><span>работа на различных устройствах.</span></p></li></ul><div><hr></div><h1><span>Страница 14 — Support</span></h1><h1><span>💬 Поддержка и обратная связь</span></h1><p><span>Если вы обнаружили ошибку, хотите предложить улучшение или сообщить о проблеме совместимости, используйте GitHub.</span></p><h2><span>Сообщить об ошибке</span></h2><p><a href="https://github.com/Maximka1993271/Volume-Controller-Pro/issues"><span>https://github.com/Maximka1993271/Volume-Controller-Pro/issues</span></a></p><h2><span>Исходный код</span></h2><p><a href="https://github.com/Maximka1993271/Volume-Controller-Pro"><span>https://github.com/Maximka1993271/Volume-Controller-Pro</span></a></p><h2><span>Релизы</span></h2><p><a href="https://github.com/Maximka1993271/Volume-Controller-Pro/releases"><span>https://github.com/Maximka1993271/Volume-Controller-Pro/releases</span></a></p><h2><span>Что указать в обращении</span></h2><ol start="1"><li><p><span>Версию Volume Controller Pro.</span></p></li><li><p><span>Версию Microsoft Edge.</span></p></li><li><p><span>Название сайта.</span></p></li><li><p><span>Описание проблемы.</span></p></li><li><p><span>Шаги воспроизведения.</span></p></li><li><p><span>Ожидаемый результат.</span></p></li><li><p><span>Фактический результат.</span></p></li><li><p><span>Текст ошибки или диагностический отчёт, если доступны.</span></p></li></ol><h2><span>Рекомендации по безопасности</span></h2><p><span>Не публикуйте в Issues:</span></p><ul><li><p><span>пароли;</span></p></li><li><p><span>токены доступа;</span></p></li><li><p><span>приватные ключи;</span></p></li><li><p><span>личные данные;</span></p></li><li><p><span>конфиденциальные резервные копии.</span></p></li></ul><p><span>Спасибо за использование Volume Controller Pro и помощь в развитии проекта.</span></p><div><hr></div><p><strong><span>Volume Controller Pro</span></strong><br><em><span>Better control. Better sound. Better listening.</span></em></p><!--EndFragment-->
+</body>
+</html>
